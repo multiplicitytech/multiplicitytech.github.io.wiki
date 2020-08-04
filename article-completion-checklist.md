@@ -12,3 +12,5 @@ things to check before an article goes live
 * double check all links
 * thumbnail works on homepage?
 * match homepage colors to article colors
+
+*FINAL STEP: RENAME HTML FILE*
